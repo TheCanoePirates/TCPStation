@@ -2226,6 +2226,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"acorn@npm:^8.15.0":
+  version: 8.19.0
+  resolution: "acorn@npm:8.19.0"
+  bin:
+    acorn: bin/acorn
+  checksum: 6d15573f5a6eeb9f58dd716550d0d6dc58760fab037a4c32c8a83d6d316f958728c716f3f93791d35683d198eba4c00b6408eabc4fc85d4ba754a19e738b38bc
+  languageName: node
+  linkType: hard
+
 "agent-base@npm:6, agent-base@npm:^6.0.2":
   version: 6.0.2
   resolution: "agent-base@npm:6.0.2"
@@ -8978,7 +8987,7 @@ resolve@^1.20.0:
   languageName: node
   linkType: hard
 
-"terser@npm:^5.16.8, terser@npm:^5.24.0":
+"terser@npm:^5.16.8":
   version: 5.24.0
   resolution: "terser@npm:5.24.0"
   dependencies:
@@ -8989,6 +8998,20 @@ resolve@^1.20.0:
   bin:
     terser: bin/terser
   checksum: d88f774b6fa711a234fcecefd7657f99189c367e17dbe95a51c2776d426ad0e4d98d1ffe6edfdf299877c7602e495bdd711d21b2caaec188410795e5447d0f6c
+  languageName: node
+  linkType: hard
+
+"terser@npm:^5.51.3":
+  version: 5.51.3
+  resolution: "terser@npm:5.51.3"
+  dependencies:
+    "@jridgewell/source-map": ^0.3.3
+    acorn: ^8.15.0
+    commander: ^2.20.0
+    source-map-support: ~0.5.20
+  bin:
+    terser: bin/terser
+  checksum: 761154f1f06fbef22750cbb50fb7e75726e632e8c43d7a1a7bbf356348cc5d0dc147618ed49e74255df47586e80ee7d7b26f130e4af4bbd8bcaffa375d3bc56c
   languageName: node
   linkType: hard
 
@@ -9080,7 +9103,7 @@ resolve@^1.20.0:
   dependencies:
     core-js: ^3.33.3
     regenerator-runtime: ^0.14.0
-    terser: ^5.24.0
+    terser: ^5.51.3
     unfetch: ^5.0.0
   languageName: unknown
   linkType: soft
